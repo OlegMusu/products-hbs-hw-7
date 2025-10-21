@@ -1,0 +1,19 @@
+ul{
+list-style-type: none;
+}
+h2,
+p{
+    margin: 0;
+}
+.name, .price{
+    margin-bottom: 10px;
+}
+.product-list{
+    display: flex;
+    gap: 15px;
+}
+.product-item{
+    padding: 10px;
+    border: 1px solid teal;
+    border-radius: 8px;
+}

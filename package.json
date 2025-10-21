@@ -1,0 +1,27 @@
+{
+  "name": "products-hbs-hw-7",
+  "version": "1.0.0",
+  "description": "1. npm init -y;\r 2. npm install parcel --save-dev;\r 3. Змінити скрипт у package.json;\r 4. Створити папку src , у ній :\r -index.js (Підключити скрипт до index.html ),\r - data.js, \r - папку templates -> файл products.hbs, \r - папку styles -> index.css.",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "parcel index.html"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OlegMusu/products-hbs-hw-7.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/OlegMusu/products-hbs-hw-7/issues"
+  },
+  "homepage": "https://github.com/OlegMusu/products-hbs-hw-7#readme",
+  "devDependencies": {
+    "parcel": "^2.16.0"
+  },
+  "dependencies": {
+    "handlebars": "^4.7.8",
+    "parcel-transformer-hbs": "^1.0.4"
+  }
+}

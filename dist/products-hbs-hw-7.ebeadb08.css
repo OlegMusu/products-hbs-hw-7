@@ -1,0 +1,23 @@
+ul {
+  list-style-type: none;
+}
+
+h2, p {
+  margin: 0;
+}
+
+.name, .price {
+  margin-bottom: 10px;
+}
+
+.product-list {
+  gap: 15px;
+  display: flex;
+}
+
+.product-item {
+  border: 1px solid teal;
+  border-radius: 8px;
+  padding: 10px;
+}
+/*# sourceMappingURL=products-hbs-hw-7.ebeadb08.css.map */
